@@ -66,7 +66,7 @@ Alternatively, you can also emit the scripts at the end of the `body` element.
 
 ## Startup
 
-Basic Bundles need an initialization on startup. The following block is suited for both MVC and WebForms and can live in `Global.asax`'s `Application_Start` or in Owin's `OwinStartup`, in case you use that:
+Basic Bundles needs an initialization on startup. The following block is suited for both MVC and WebForms and can live in `Global.asax`'s `Application_Start` or in Owin's `OwinStartup`, in case you use that:
 
 ```
 IronStone.Web.BasicBundles.Configuration.Install(
@@ -80,7 +80,7 @@ IronStone.Web.BasicBundles.Configuration.Install(
 );
 ```
 
-All configuration errors your make in your `BundleConfig` with come at you as exceptions from that line.
+All configuration errors you make in your `BundleConfig` will come at you as exceptions from that line.
 
 If don't need actual bundling, but only use BasicBundles for versioning, that's all the configuration you need. If, however, BasicBundles needs to serve the actual bundles then the handling of such requests must be installed.
 
