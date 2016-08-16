@@ -14,7 +14,7 @@ Install-Package IronStone.Web.BasicBundles
 
 ## Bundle Configuration
 
-Create a file named `BundleConfig.cs` in your App_Code with the following template:
+Create a file named `BundleConfig.cs` in your App_Start with the following template:
 
 ```
 using IronStone.Web.BasicBundles;
